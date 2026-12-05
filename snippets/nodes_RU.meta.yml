@@ -20,7 +20,7 @@ proxies:
   - h2
   client-fingerprint: chrome
   encryption: none
-  name: 🇷🇺RU_1|1.8MB/s
+  name: '🇷🇺 俄罗斯 | RUS #1'
   network: xhttp
   port: 443
   server: ru1.meowcat.me
